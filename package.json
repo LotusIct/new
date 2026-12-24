@@ -6,8 +6,9 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "lint": "eslint .",
-    "preview": "vite preview"
+    "lint": "eslint src/App.tsx src/miraiPlan.ts src/main.tsx vite.config.ts",
+    "preview": "vite preview",
+    "test": "node --experimental-strip-types --test tests/mirai-plan.test.mjs"
   },
   "dependencies": {
     "framer-motion": "^12.23.24",

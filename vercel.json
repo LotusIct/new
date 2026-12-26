@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "buildCommand": "mkdir -p dist && cp index.html styles.css app.js proposal.js dist/ && cp -R images dist/",
+  "installCommand": "",
+  "outputDirectory": "dist"
+}
